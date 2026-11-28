@@ -1,0 +1,38 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #2c5aa0;
+  color: #fff;
+}
+
+.header-titulo {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.header-nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.header-nav button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.header-nav button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.header-nav button.activo {
+  background: #fff;
+  color: #2c5aa0;
+  font-weight: 600;
+}

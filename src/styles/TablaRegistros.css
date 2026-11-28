@@ -1,0 +1,45 @@
+.tabla-contenedor {
+  max-width: 900px;
+  margin: 2rem auto;
+  overflow-x: auto;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.tabla th,
+.tabla td {
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.tabla th {
+  background: #f3f4f6;
+}
+
+.tabla tbody tr:hover {
+  background: #f9fafb;
+}
+
+.tabla-vacia {
+  text-align: center;
+  margin: 2rem;
+  color: #6b7280;
+}
+
+.btn-eliminar {
+  padding: 0.3rem 0.7rem;
+  border: none;
+  border-radius: 6px;
+  background: #c0392b;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-eliminar:hover {
+  background: #a93226;
+}
